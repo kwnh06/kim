@@ -1,0 +1,20 @@
+# Môi trường ảo (Quan trọng nhất - không đẩy cái này lên)
+.venv/
+venv/
+ENV/
+
+# Các file rác của Python
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# File cấu hình của PyCharm
+.idea/
+
+# File dữ liệu nặng (Nếu bạn không muốn đẩy bộ dataset lên)
+data/raw_dataset.csv
+data/processed_dataset.csv
+
+# Các file nén
+*.zip
+*.tar.gz
